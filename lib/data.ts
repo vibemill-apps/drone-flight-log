@@ -50,3 +50,4 @@ export function getAnomalyCount(): number {
 export function getUpcomingMaintenance(): MaintenanceItem[] {
   return maintenanceSchedule.filter(m => m.status !== 'ok');
 }
+// works
